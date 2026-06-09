@@ -1,0 +1,4 @@
+echo outputs/ > .gitignore
+echo venv/ >> .gitignore
+echo src/__pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
